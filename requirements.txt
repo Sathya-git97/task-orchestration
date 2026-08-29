@@ -1,0 +1,5 @@
+pytest>=8.0.0
+
+# Optional: only required if you use AnthropicBrain (adapters/anthropic_brain.py)
+# instead of the built-in FakeBrain demo/test double.
+anthropic>=0.40.0
